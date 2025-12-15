@@ -1,0 +1,570 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #fbfdfc;
+  color: #111;
+}
+
+/* Top Bar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Contact info */
+.contact {
+    font-size: 14px;
+    color: #333;
+}
+
+.contact i {
+    color: #555;
+    margin-right: 5px;
+}
+
+/* Social Icons */
+.social-icons a {
+    margin-left: 15px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: inline-block;
+}
+
+/* Hover Effect */
+.social-icons a:hover {
+    transform: translateY(-5px);
+}
+
+/* Official Colors */
+.facebook {
+    color: #1877f2;
+}
+
+.whatsapp {
+    color: #25D366;
+}
+
+.linkedin {
+    color: #0A66C2;
+}
+
+.instagram {
+    color: #E4405F;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #111;
+  font-size: 15px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.dark {
+  background: #111;
+  color: #fff;
+  border: none;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #111;
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: #f9fbfa;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #555;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: #eef5f1;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* ===== BUTTONS ===== */
+.hero-btns {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 0 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Outline button */
+.btn-outline {
+  border: 1px solid #000;
+  color: #000;
+}
+
+.btn-outline:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 128, 0, 0.25);
+  border-color: #16a34a;
+  color: #16a34a;
+}
+
+/* Green button */
+.btn-green {
+  background: #16a34a;
+  color: #fff;
+}
+
+.btn-green:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.5);
+  background: #15803d;
+}
+
+/* ===== NAV MENU ===== */
+.menu a {
+  margin: 0 14px;
+  text-decoration: none;
+  color: #111;
+  position: relative;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+/* underline effect */
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #16a34a;
+  transition: width 0.3s ease;
+}
+
+.menu a:hover {
+  color: #16a34a;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+/* ------card part start------- */
+.pricing-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  padding: 40px;
+}
+
+.pricing-card {
+  width: 300px;
+  padding: 30px;
+  border: 2px solid #34BD3A; /* green border */
+  border-radius: 16px;
+  background: #fff;
+  color: #000; /* text black */
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+/* Hover animation */
+.pricing-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px #34BD3A;
+}
+
+/* Popular card */
+.pricing-card.popular {
+  box-shadow: 0 10px 30px #34BD3A;
+}
+
+/* Headings */
+.pricing-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.pricing-card h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* List */
+.pricing-card ul {
+  padding-left: 18px;
+}
+
+.pricing-card ul li {
+  margin-bottom: 10px;
+}
+
+/* Button */
+.pricing-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #34BD3A;
+  background: transparent;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button hover */
+.pricing-card button:hover {
+  background: #34BD3A;
+  color: #fff;
+}
+
+
+/* ------card part end------- */
+.pricing-card {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ----------middle part start */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.tools-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* TITLE */
+.title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #000;
+}
+/* -------text color------- */
+
+
+/* -------text color end------- */
+.gradient-text {
+  background: linear-gradient(100deg, #000, #16a34a, #16a34a);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textFlow 3s linear infinite;
+}
+
+@keyframes textFlow {
+  from { background-position: 0% }
+  to { background-position: 100% }
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #666;
+}
+
+/* GRID */
+.tools-grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+/* CARD */
+.tool-card {
+  background: #fff;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 25px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.tool-card i {
+  font-size: 34px;
+}
+
+.tool-card span {
+  font-weight: 600;
+  color: #111;
+}
+
+/* HOVER */
+.tool-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== ORIGINAL COLORS ===== */
+.react i { color: #61dafb; }
+.angular i { color: #dd0031; }
+.vue i { color: #42b883; }
+.node i { color: #339933; }
+.js i { color: #f7df1e; }
+.html i { color: #e34f26; }
+.css i { color: #1572b6; }
+.sass i { color: #cc6699; }
+.tailwind i { color: #38bdf8; }
+
+.mongodb i { color: #47a248; }
+.postgres i { color: #336791; }
+
+.git i { color: #f05032; }
+.github i { color: #000; }
+.docker i { color: #2496ed; }
+.express i { color: #000; }
+.firebase i { color: #ffca28; }
+.ts i { color: #3178c6; }
+.graphql i { color: #e10098; }
+.redux i { color: #764abc; }
+
+
+/* ----------middle part end */
+/* ----------Middle part 2 start------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+/* SECTION */
+.services {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 34px;
+  margin-bottom: 55px;
+  color: #222;
+}
+
+/* GRID */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.service-card {
+  background: #ffffff;
+  padding: 40px 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: all 0.45s ease;
+}
+
+/* ICON */
+.service-card .icon {
+  width: 75px;
+  height: 75px;
+  background: #d3d3d3;
+  border-radius: 50%;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #111;
+  transition: all 0.45s ease;
+}
+
+/* TEXT */
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.service-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* 🖤 HOVER EFFECT */
+.service-card:hover {
+  transform: translateY(-18px);
+  background: #000;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.service-card:hover h3,
+.service-card:hover p {
+  color: #fff;
+}
+
+.service-card:hover .icon {
+  background: #fff;
+  color: #000;
+}
+
+
+/* ----------Middle part 2 end------------- */
+/* ----------project part start----------- */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#ffffff;
+}
+
+/* Section */
+.projects{
+  padding: 60px 6%;
+}
+
+.projects h2{
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+/* Grid */
+.project-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.project-card{
+  position: relative;
+  background: #111;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+/* Image */
+.project-card img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* Hover Effect */
+.project-card:hover{
+  transform: translateY(-15px);
+  box-shadow: 
+    0 0 25px rgba(0, 255, 120, 0.6),
+    0 0 60px rgba(0, 255, 120, 0.4);
+}
+
+/* Dark overlay */
+.project-card::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.2),
+    rgba(0,0,0,0.9)
+  );
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.project-card:hover::after{
+  opacity: 1;
+}
+
+/* Image zoom */
+.project-card:hover img{
+  transform: scale(1.08);
+}
+/* ----------project part end----------- */
+/* ----------reveiw part start----------- */
+
+
+/* ----------reveiw part end----------- */
